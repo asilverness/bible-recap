@@ -14,12 +14,12 @@
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;color-scheme:light;background:#fff;color:#2b1518;font:17px/1.5 "Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif}
+body{margin:0;color-scheme:light;background:#fff;color:#0a2240;font:17px/1.5 "Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif}
 h1,h2,h3,p{margin:0}
 .serif,h1,h2{font-family:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;font-weight:700;line-height:1.08}
 button{font:inherit;color:inherit;margin:0;-webkit-appearance:none;appearance:none;cursor:pointer;touch-action:manipulation}
-a{color:#7a1522}
-a:focus,button:focus{outline:3px solid #e9a800;outline-offset:2px}
+a{color:#034c90}
+a:focus,button:focus{outline:3px solid #f8770f;outline-offset:2px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -27,28 +27,28 @@ a:focus,button:focus{outline:3px solid #e9a800;outline-offset:2px}
 
 <style>
 .top{display:flex;min-height:100vh}
-.cover{position:relative;flex:0 0 43%;width:43%;background:#6b1420;color:#fff;padding:44px 40px 36px;display:flex;flex-direction:column;overflow:hidden}
+.cover{position:relative;flex:0 0 43%;width:43%;background:#0065a3;color:#fff;padding:44px 40px 36px;display:flex;flex-direction:column;overflow:hidden}
 .cover h1{font-size:150px;letter-spacing:-3px;line-height:1;margin:14px 0 0 -4px}
 .cover h1 span{display:block;font-size:64px;letter-spacing:-1px;margin-left:2px}
 .cover .date{font-size:21px;font-weight:500}
-.ribbon{position:absolute;top:0;right:44px;width:46px;background:#ffc21f;transition:height .5s;-webkit-clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 20px),0 100%);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 20px),0 100%)}
+.ribbon{position:absolute;top:0;right:44px;width:46px;background:#f8770f;transition:height .5s;-webkit-clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 20px),0 100%);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 20px),0 100%)}
 .count{margin-top:auto;padding-right:70px;font-size:18px}
 .count b{display:block;font-size:34px;line-height:1.15}
 .nav{display:flex;margin-top:26px}
 .nav button{min-height:52px;padding:0 20px;margin-right:12px;border:2px solid #fff;border-radius:8px;background:transparent;color:#fff;font-weight:600}
 .nav button:disabled{opacity:.35}
 .page{flex:1;min-width:0;padding:44px 48px 36px;display:flex;flex-direction:column;justify-content:center}
-.page h2{font-size:46px;color:#2b1518;margin-bottom:30px}
+.page h2{font-size:46px;color:#0a2240;margin-bottom:30px}
 .page h2 span{display:block}
 .page.long h2{font-size:34px}
-.btn{display:block;width:100%;min-height:64px;padding:17px 22px;margin-bottom:14px;border-radius:10px;border:2px solid #6b1420;text-align:center;text-decoration:none;font-size:20px;line-height:1.4;font-weight:600;color:#6b1420;background:#fff}
-.btn.main{background:#6b1420;color:#fff}
-.btn.done{background:#ffc21f;border-color:#ffc21f;color:#2b1518;margin-top:16px}
-.btn.done.on{background:#fff;border-color:#ffc21f}
+.btn{display:block;width:100%;min-height:64px;padding:17px 22px;margin-bottom:14px;border-radius:10px;border:2px solid #0065a3;text-align:center;text-decoration:none;font-size:20px;line-height:1.4;font-weight:600;color:#0065a3;background:#fff}
+.btn.main{background:#0065a3;color:#fff}
+.btn.done{background:#f8770f;border-color:#f8770f;color:#0a2240;margin-top:16px}
+.btn.done.on{background:#fff;border-color:#f8770f}
 .small{font-size:16px;margin-top:4px}
 .small a{display:inline-block;padding:9px 0;margin-right:18px}
-.note{background:#fff3cf;border-radius:10px;padding:14px 18px;margin-bottom:24px}
-.note a,.note button{color:#7a1522;font-weight:600}
+.note{background:#fff0e0;border-radius:10px;padding:14px 18px;margin-bottom:24px}
+.note a,.note button{color:#034c90;font-weight:600}
 .note button{background:none;border:0;padding:8px 0;text-decoration:underline}
 @media (max-width:900px){
  .top{display:block;min-height:0}
@@ -86,14 +86,14 @@ a:focus,button:focus{outline:3px solid #e9a800;outline-offset:2px}
 </div>
 
 <style>
-.year{background:#f6e9e6;padding:44px 40px 56px}
+.year{background:#e4f0f8;padding:44px 40px 56px}
 .year h2{font-size:34px;margin-bottom:24px}
 .months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:28px 26px}
 .months h3{font-size:18px;margin-bottom:6px}
 .cells{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-gap:3px}
 .cells button{height:32px;padding:0;border:0;border-radius:5px;background:#fff;font-size:14px;line-height:32px}
-.cells .on{background:#6b1420;color:#fff}
-.cells .now{box-shadow:0 0 0 3px #e9a800}
+.cells .on{background:#0065a3;color:#fff}
+.cells .now{box-shadow:0 0 0 3px #f8770f}
 .cells .sel{font-weight:700;text-decoration:underline}
 @media (max-width:900px){.months{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.year{padding:32px 20px 44px}.months{grid-template-columns:minmax(0,1fr)}.cells button{height:42px;line-height:42px;font-size:16px}}
